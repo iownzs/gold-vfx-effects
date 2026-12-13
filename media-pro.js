@@ -3,13 +3,14 @@
 let small,mask,subject,recorder,stream,timer,parts=[];
 const make=()=>document.createElement('canvas');
 function resize(c,w,h){if(c.width!==w||c.height!==h){c.width=w;c.height=h;}return c.getContext('2d');}
-function segment(c,src,m,operation,p){if(!m||!m.data||m.data.length!==m.width*m.height)return false;const w=c.canvas.width,h=c.canvas.height,s=p?.settings||{},color=/^#[0-9a-f]{6}$/i.test(s.color)?s.color:'#eab94f',a=Math.max(0,Math.min(1,(s.intensity??75)/100*(s.opacity??85)/100));small??=make();mask??=make();subject??=make();
+function segment(c,src,m,operation,p,background=null){if(!m||!m.data||m.data.length!==m.width*m.height)return false;const w=c.canvas.width,h=c.canvas.height,s=p?.settings||{},color=/^#[0-9a-f]{6}$/i.test(s.color)?s.color:'#eab94f',a=Math.max(0,Math.min(1,(s.intensity??75)/100*(s.opacity??85)/100));small??=make();mask??=make();subject??=make();
 const sc=resize(small,m.width,m.height),mc=resize(mask,w,h),pc=resize(subject,w,h),im=sc.createImageData(m.width,m.height);
 for(let i=0;i<m.data.length;i++){let t=Math.max(0,Math.min(1,(m.data[i]-.24)/.52));t=t*t*(3-2*t);im.data[4*i]=im.data[4*i+1]=im.data[4*i+2]=255;im.data[4*i+3]=Math.round(t*255);}
 sc.putImageData(im,0,0);mc.clearRect(0,0,w,h);mc.drawImage(small,0,0,w,h);
 pc.clearRect(0,0,w,h);pc.globalCompositeOperation='source-over';pc.drawImage(src,0,0,w,h);pc.globalCompositeOperation='destination-in';pc.drawImage(mask,0,0);pc.globalCompositeOperation='source-over';
 c.save();c.globalAlpha=1;
 if(operation==='blur'){c.filter='blur('+Math.max(2,h*.035*a)+'px)';c.drawImage(src,0,0,w,h);c.filter='none';c.drawImage(subject,0,0);}
+else if(operation==='replace'){if(!background){c.restore();return false;}c.clearRect(0,0,w,h);c.drawImage(background,0,0,w,h);c.drawImage(subject,0,0);}
 else if(operation==='remove'){c.clearRect(0,0,w,h);c.drawImage(subject,0,0);}
 else if(operation==='outline'||operation==='aura'){const r=Math.max(2,h*.012*(.5+(s.size??40)/100));pc.globalCompositeOperation='source-in';pc.fillStyle=color;pc.fillRect(0,0,w,h);pc.globalCompositeOperation='source-over';c.globalAlpha=a;c.shadowColor=color;c.shadowBlur=operation==='aura'?r*3:r*.8;for(let i=0;i<12;i++){let q=i*Math.PI/6;c.drawImage(subject,Math.cos(q)*r,Math.sin(q)*r);}c.shadowBlur=0;c.globalAlpha=1;pc.clearRect(0,0,w,h);pc.drawImage(src,0,0,w,h);pc.globalCompositeOperation='destination-in';pc.drawImage(mask,0,0);pc.globalCompositeOperation='source-over';c.drawImage(subject,0,0);}
 else if(operation==='trail'){c.globalAlpha=a*.32;for(let i=3;i>0;i--)c.drawImage(subject,-w*.035*i,0);c.globalAlpha=1;c.drawImage(subject,0,0);}
