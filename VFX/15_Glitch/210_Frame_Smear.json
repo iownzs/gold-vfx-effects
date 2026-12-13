@@ -1,0 +1,21 @@
+{
+  "id": "vfx_210",
+  "name": "Frame Smear",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "datamosh",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/15_Glitch/210_Frame_Smear.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

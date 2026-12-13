@@ -1,0 +1,21 @@
+{
+  "id": "vfx_325",
+  "name": "Zoom Transition Center",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "zoom",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/18_Transitions/325_Zoom_Transition_Center.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

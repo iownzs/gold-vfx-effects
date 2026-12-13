@@ -1,0 +1,19 @@
+{
+  "id": "vfx_048",
+  "name": "Plasma Energy",
+  "category": "05_Lightning_Electricity",
+  "mode": "plasma",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#c06eff"
+  },
+  "path": "VFX/05_Lightning_Electricity/048_Plasma_Energy.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_125",
+  "name": "Pan Right",
+  "category": "13_Camera",
+  "kind": "camera",
+  "mode": "pan",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/13_Camera/125_Pan_Right.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

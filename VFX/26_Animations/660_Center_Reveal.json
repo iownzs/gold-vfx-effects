@@ -1,0 +1,21 @@
+{
+  "id": "vfx_660",
+  "name": "Center Reveal",
+  "category": "26_Animations",
+  "kind": "animation",
+  "mode": "reveal",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/26_Animations/660_Center_Reveal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

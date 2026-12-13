@@ -1,0 +1,21 @@
+{
+  "id": "vfx_393",
+  "name": "Body Frame",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "box",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/19_Body/393_Body_Frame.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_412",
+  "name": "Sparkle Eyes",
+  "category": "20_Face",
+  "kind": "face",
+  "mode": "eyes",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/20_Face/412_Sparkle_Eyes.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

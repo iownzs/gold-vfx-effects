@@ -1,0 +1,19 @@
+{
+  "id": "vfx_044",
+  "name": "Electric Aura",
+  "category": "05_Lightning_Electricity",
+  "mode": "arc",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#79d8ff"
+  },
+  "path": "VFX/05_Lightning_Electricity/044_Electric_Aura.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_628",
+  "name": "Slide Up",
+  "category": "26_Animations",
+  "kind": "animation",
+  "mode": "slide",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/26_Animations/628_Slide_Up.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

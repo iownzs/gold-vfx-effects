@@ -1,0 +1,19 @@
+{
+  "id": "vfx_072",
+  "name": "Light Leak",
+  "category": "08_Light_Optical",
+  "mode": "leak",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff774e"
+  },
+  "path": "VFX/08_Light_Optical/072_Light_Leak.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_358",
+  "name": "Glitch Reveal Fast",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "glitch",
+  "variant": 7,
+  "settings": {
+    "intensity": 70,
+    "speed": 70,
+    "density": 50,
+    "size": 77,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/358_Glitch_Reveal_Fast.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

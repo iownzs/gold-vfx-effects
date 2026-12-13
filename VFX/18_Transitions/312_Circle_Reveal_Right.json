@@ -1,0 +1,21 @@
+{
+  "id": "vfx_312",
+  "name": "Circle Reveal Right",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "circle",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/312_Circle_Reveal_Right.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

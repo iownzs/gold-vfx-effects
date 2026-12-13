@@ -1,0 +1,21 @@
+{
+  "id": "vfx_194",
+  "name": "Horizontal Jitter",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "tear",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/15_Glitch/194_Horizontal_Jitter.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

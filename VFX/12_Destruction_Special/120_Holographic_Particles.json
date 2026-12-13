@@ -1,0 +1,19 @@
+{
+  "id": "vfx_120",
+  "name": "Holographic Particles",
+  "category": "12_Destruction_Special",
+  "mode": "holo",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#60eeff"
+  },
+  "path": "VFX/12_Destruction_Special/120_Holographic_Particles.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

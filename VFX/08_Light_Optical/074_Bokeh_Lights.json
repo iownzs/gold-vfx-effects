@@ -1,0 +1,19 @@
+{
+  "id": "vfx_074",
+  "name": "Bokeh Lights",
+  "category": "08_Light_Optical",
+  "mode": "bokeh",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "rainbow"
+  },
+  "path": "VFX/08_Light_Optical/074_Bokeh_Lights.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

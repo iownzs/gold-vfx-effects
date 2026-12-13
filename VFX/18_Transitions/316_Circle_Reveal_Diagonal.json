@@ -1,0 +1,21 @@
+{
+  "id": "vfx_316",
+  "name": "Circle Reveal Diagonal",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "circle",
+  "variant": 5,
+  "settings": {
+    "intensity": 70,
+    "speed": 60,
+    "density": 50,
+    "size": 65,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/18_Transitions/316_Circle_Reveal_Diagonal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

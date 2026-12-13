@@ -1,0 +1,21 @@
+{
+  "id": "vfx_252",
+  "name": "Miniature Focus",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "tilt",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/17_Blur_Focus/252_Miniature_Focus.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

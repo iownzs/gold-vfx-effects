@@ -1,0 +1,19 @@
+{
+  "id": "vfx_117",
+  "name": "Film Burn",
+  "category": "12_Destruction_Special",
+  "mode": "burn",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff913a"
+  },
+  "path": "VFX/12_Destruction_Special/117_Film_Burn.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

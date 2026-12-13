@@ -1,0 +1,21 @@
+{
+  "id": "vfx_294",
+  "name": "Push Down",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "push",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/294_Push_Down.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

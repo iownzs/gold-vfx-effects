@@ -1,0 +1,19 @@
+{
+  "id": "vfx_059",
+  "name": "Sandstorm",
+  "category": "06_Nature",
+  "mode": "sand",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#c4a06a"
+  },
+  "path": "VFX/06_Nature/059_Sandstorm.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

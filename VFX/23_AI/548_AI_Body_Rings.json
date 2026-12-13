@@ -1,0 +1,22 @@
+{
+  "id": "vfx_548",
+  "name": "AI Body Rings",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "body",
+  "variant": 17,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b",
+    "operation": "rings"
+  },
+  "path": "VFX/23_AI/548_AI_Body_Rings.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

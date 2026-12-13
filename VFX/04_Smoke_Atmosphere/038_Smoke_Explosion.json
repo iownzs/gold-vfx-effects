@@ -1,0 +1,19 @@
+{
+  "id": "vfx_038",
+  "name": "Smoke Explosion",
+  "category": "04_Smoke_Atmosphere",
+  "mode": "smokeburst",
+  "settings": {
+    "intensity": 90,
+    "speed": 75,
+    "density": 90,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#a9adb2"
+  },
+  "path": "VFX/04_Smoke_Atmosphere/038_Smoke_Explosion.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

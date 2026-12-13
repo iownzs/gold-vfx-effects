@@ -1,0 +1,21 @@
+{
+  "id": "vfx_458",
+  "name": "Pastel Gradient",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "gradient",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/21_Text/458_Pastel_Gradient.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

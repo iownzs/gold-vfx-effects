@@ -1,0 +1,19 @@
+{
+  "id": "vfx_010",
+  "name": "Particle Vortex",
+  "category": "01_Particles",
+  "mode": "vortex",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#9b9dff"
+  },
+  "path": "VFX/01_Particles/010_Particle_Vortex.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

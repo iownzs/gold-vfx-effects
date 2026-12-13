@@ -1,0 +1,19 @@
+{
+  "id": "vfx_005",
+  "name": "Magic Dust",
+  "category": "01_Particles",
+  "mode": "spark",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ad73ff"
+  },
+  "path": "VFX/01_Particles/005_Magic_Dust.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

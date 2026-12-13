@@ -1,0 +1,21 @@
+{
+  "id": "vfx_520",
+  "name": "Digital Text",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "glitch",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/22_Text_Animations/520_Digital_Text.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

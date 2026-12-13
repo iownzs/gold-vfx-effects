@@ -1,0 +1,21 @@
+{
+  "id": "vfx_134",
+  "name": "Earthquake",
+  "category": "13_Camera",
+  "kind": "camera",
+  "mode": "shake",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/13_Camera/134_Earthquake.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

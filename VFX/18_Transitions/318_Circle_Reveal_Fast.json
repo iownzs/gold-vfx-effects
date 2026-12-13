@@ -1,0 +1,21 @@
+{
+  "id": "vfx_318",
+  "name": "Circle Reveal Fast",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "circle",
+  "variant": 7,
+  "settings": {
+    "intensity": 70,
+    "speed": 70,
+    "density": 50,
+    "size": 77,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/318_Circle_Reveal_Fast.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

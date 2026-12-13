@@ -1,0 +1,21 @@
+{
+  "id": "vfx_424",
+  "name": "Neon Mesh",
+  "category": "20_Face",
+  "kind": "face",
+  "mode": "mesh",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/20_Face/424_Neon_Mesh.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

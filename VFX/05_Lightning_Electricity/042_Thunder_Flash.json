@@ -1,0 +1,19 @@
+{
+  "id": "vfx_042",
+  "name": "Thunder Flash",
+  "category": "05_Lightning_Electricity",
+  "mode": "flash",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#e4efff"
+  },
+  "path": "VFX/05_Lightning_Electricity/042_Thunder_Flash.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

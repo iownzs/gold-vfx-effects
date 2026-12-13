@@ -1,0 +1,19 @@
+{
+  "id": "vfx_047",
+  "name": "Red Lightning",
+  "category": "05_Lightning_Electricity",
+  "mode": "bolt",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff4355"
+  },
+  "path": "VFX/05_Lightning_Electricity/047_Red_Lightning.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

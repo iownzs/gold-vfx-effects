@@ -1,0 +1,19 @@
+{
+  "id": "vfx_109",
+  "name": "Energy Explosion",
+  "category": "11_Energy_Fantasy",
+  "mode": "burst",
+  "settings": {
+    "intensity": 90,
+    "speed": 75,
+    "density": 90,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#83d6ff"
+  },
+  "path": "VFX/11_Energy_Fantasy/109_Energy_Explosion.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_116",
+  "name": "Debris",
+  "category": "12_Destruction_Special",
+  "mode": "debris",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#b7a998"
+  },
+  "path": "VFX/12_Destruction_Special/116_Debris.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

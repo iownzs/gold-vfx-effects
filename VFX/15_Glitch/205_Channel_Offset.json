@@ -1,0 +1,21 @@
+{
+  "id": "vfx_205",
+  "name": "Channel Offset",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "offset",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/15_Glitch/205_Channel_Offset.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

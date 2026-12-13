@@ -1,0 +1,21 @@
+{
+  "id": "vfx_604",
+  "name": "Neon Grid",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "grid",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/25_3D/604_Neon_Grid.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

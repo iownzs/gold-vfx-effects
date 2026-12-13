@@ -1,0 +1,19 @@
+{
+  "id": "vfx_013",
+  "name": "Rainstorm",
+  "category": "02_Weather",
+  "mode": "storm",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#b8c9df"
+  },
+  "path": "VFX/02_Weather/013_Rainstorm.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

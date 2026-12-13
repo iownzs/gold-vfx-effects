@@ -1,0 +1,21 @@
+{
+  "id": "vfx_220",
+  "name": "Stretch Wide",
+  "category": "16_Distortion",
+  "kind": "distortion",
+  "mode": "stretch",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/16_Distortion/220_Stretch_Wide.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

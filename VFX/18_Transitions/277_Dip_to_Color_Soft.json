@@ -1,0 +1,21 @@
+{
+  "id": "vfx_277",
+  "name": "Dip to Color Soft",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 65,
+    "density": 50,
+    "size": 71,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/277_Dip_to_Color_Soft.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

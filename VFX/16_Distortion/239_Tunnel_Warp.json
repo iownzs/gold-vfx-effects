@@ -1,0 +1,21 @@
+{
+  "id": "vfx_239",
+  "name": "Tunnel Warp",
+  "category": "16_Distortion",
+  "kind": "distortion",
+  "mode": "warp",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/16_Distortion/239_Tunnel_Warp.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

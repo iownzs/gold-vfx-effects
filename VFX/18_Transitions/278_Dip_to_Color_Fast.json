@@ -1,0 +1,21 @@
+{
+  "id": "vfx_278",
+  "name": "Dip to Color Fast",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 7,
+  "settings": {
+    "intensity": 70,
+    "speed": 70,
+    "density": 50,
+    "size": 77,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/278_Dip_to_Color_Fast.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

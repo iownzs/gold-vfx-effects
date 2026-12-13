@@ -1,0 +1,21 @@
+{
+  "id": "vfx_204",
+  "name": "VHS Tape",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "vhs",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/15_Glitch/204_VHS_Tape.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

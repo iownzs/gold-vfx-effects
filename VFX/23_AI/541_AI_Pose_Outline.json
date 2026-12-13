@@ -1,0 +1,22 @@
+{
+  "id": "vfx_541",
+  "name": "AI Pose Outline",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "body",
+  "variant": 10,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f",
+    "operation": "outline"
+  },
+  "path": "VFX/23_AI/541_AI_Pose_Outline.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

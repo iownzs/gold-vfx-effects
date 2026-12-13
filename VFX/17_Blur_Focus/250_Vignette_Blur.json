@@ -1,0 +1,21 @@
+{
+  "id": "vfx_250",
+  "name": "Vignette Blur",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "edge",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/17_Blur_Focus/250_Vignette_Blur.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

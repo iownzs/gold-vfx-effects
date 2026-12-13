@@ -1,0 +1,21 @@
+{
+  "id": "vfx_363",
+  "name": "White Outline",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "outline",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ffffff"
+  },
+  "path": "VFX/19_Body/363_White_Outline.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

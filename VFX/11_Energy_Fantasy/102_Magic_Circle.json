@@ -1,0 +1,19 @@
+{
+  "id": "vfx_102",
+  "name": "Magic Circle",
+  "category": "11_Energy_Fantasy",
+  "mode": "magic",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#c084ff"
+  },
+  "path": "VFX/11_Energy_Fantasy/102_Magic_Circle.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

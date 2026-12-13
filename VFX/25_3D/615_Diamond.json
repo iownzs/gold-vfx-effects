@@ -1,0 +1,21 @@
+{
+  "id": "vfx_615",
+  "name": "Diamond",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "poly",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/25_3D/615_Diamond.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_249",
+  "name": "Edge Blur",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "edge",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/17_Blur_Focus/249_Edge_Blur.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

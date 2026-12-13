@@ -1,0 +1,21 @@
+{
+  "id": "vfx_426",
+  "name": "Face Frame",
+  "category": "20_Face",
+  "kind": "face",
+  "mode": "focus",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/20_Face/426_Face_Frame.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

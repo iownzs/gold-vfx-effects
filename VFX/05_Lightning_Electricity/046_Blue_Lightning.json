@@ -1,0 +1,19 @@
+{
+  "id": "vfx_046",
+  "name": "Blue Lightning",
+  "category": "05_Lightning_Electricity",
+  "mode": "bolt",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#3e9cff"
+  },
+  "path": "VFX/05_Lightning_Electricity/046_Blue_Lightning.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

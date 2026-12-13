@@ -1,0 +1,21 @@
+{
+  "id": "vfx_517",
+  "name": "Glitch Text",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "glitch",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/22_Text_Animations/517_Glitch_Text.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

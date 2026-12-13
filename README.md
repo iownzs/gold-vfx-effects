@@ -2,7 +2,7 @@
 
 Independent CapCut-inspired downloadable effects for video editing apps.
 
-**Status:** Repository setup in progress. The original 770-preset archive has not yet been imported; hosting is not live.
+**Status:** 770 presets imported. Pages activation and live endpoint verification may still be required.
 
 ## Effect inventory
 

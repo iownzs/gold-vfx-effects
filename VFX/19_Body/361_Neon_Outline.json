@@ -1,0 +1,21 @@
+{
+  "id": "vfx_361",
+  "name": "Neon Outline",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "outline",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/19_Body/361_Neon_Outline.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

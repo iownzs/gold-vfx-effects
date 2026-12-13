@@ -1,0 +1,19 @@
+{
+  "id": "vfx_022",
+  "name": "Fire Sparks",
+  "category": "03_Fire",
+  "mode": "spark",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff8d28"
+  },
+  "path": "VFX/03_Fire/022_Fire_Sparks.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

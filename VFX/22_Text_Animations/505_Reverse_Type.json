@@ -1,0 +1,21 @@
+{
+  "id": "vfx_505",
+  "name": "Reverse Type",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "type",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/22_Text_Animations/505_Reverse_Type.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

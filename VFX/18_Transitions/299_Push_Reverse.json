@@ -1,0 +1,21 @@
+{
+  "id": "vfx_299",
+  "name": "Push Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "push",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/299_Push_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

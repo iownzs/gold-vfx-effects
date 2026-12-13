@@ -1,0 +1,21 @@
+{
+  "id": "vfx_153",
+  "name": "Color Trail",
+  "category": "14_Motion",
+  "kind": "motion",
+  "mode": "trail",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/14_Motion/153_Color_Trail.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

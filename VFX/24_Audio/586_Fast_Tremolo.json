@@ -1,0 +1,21 @@
+{
+  "id": "vfx_586",
+  "name": "Fast Tremolo",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "tremolo",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/24_Audio/586_Fast_Tremolo.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

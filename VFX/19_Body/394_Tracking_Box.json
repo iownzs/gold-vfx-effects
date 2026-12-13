@@ -1,0 +1,21 @@
+{
+  "id": "vfx_394",
+  "name": "Tracking Box",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "box",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/19_Body/394_Tracking_Box.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

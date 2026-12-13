@@ -1,0 +1,21 @@
+{
+  "id": "vfx_273",
+  "name": "Dip to Color Up",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/273_Dip_to_Color_Up.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

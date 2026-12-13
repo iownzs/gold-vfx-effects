@@ -1,0 +1,30 @@
+{
+  "id": "vfx_559",
+  "name": "AI Super Resolution",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "external",
+  "variant": 28,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff",
+    "operation": "upscale"
+  },
+  "path": "VFX/23_AI/559_AI_Super_Resolution.json",
+  "version": 2,
+  "status": "external_model_required",
+  "implementation": "model_adapter_template",
+  "requirements": {
+    "provider": "not configured",
+    "operation": "upscale",
+    "input": "image or video frames",
+    "output": "processed image or video frames",
+    "model": "user-supplied compatible model",
+    "preview": "disabled"
+  }
+}

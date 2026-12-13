@@ -1,0 +1,21 @@
+{
+  "id": "vfx_193",
+  "name": "Screen Tear",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "tear",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/15_Glitch/193_Screen_Tear.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

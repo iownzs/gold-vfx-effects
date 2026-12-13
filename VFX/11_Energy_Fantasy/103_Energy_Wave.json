@@ -1,0 +1,19 @@
+{
+  "id": "vfx_103",
+  "name": "Energy Wave",
+  "category": "11_Energy_Fantasy",
+  "mode": "ripple",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#60cfff"
+  },
+  "path": "VFX/11_Energy_Fantasy/103_Energy_Wave.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

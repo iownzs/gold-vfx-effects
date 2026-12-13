@@ -1,0 +1,21 @@
+{
+  "id": "vfx_480",
+  "name": "Title Card",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "banner",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/21_Text/480_Title_Card.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

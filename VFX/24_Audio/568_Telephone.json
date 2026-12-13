@@ -1,0 +1,21 @@
+{
+  "id": "vfx_568",
+  "name": "Telephone",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "bandpass",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/24_Audio/568_Telephone.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

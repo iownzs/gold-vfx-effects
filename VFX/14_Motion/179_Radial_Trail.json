@@ -1,0 +1,21 @@
+{
+  "id": "vfx_179",
+  "name": "Radial Trail",
+  "category": "14_Motion",
+  "kind": "motion",
+  "mode": "blur",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/14_Motion/179_Radial_Trail.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

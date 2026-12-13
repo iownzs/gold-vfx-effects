@@ -1,0 +1,21 @@
+{
+  "id": "vfx_163",
+  "name": "Jump",
+  "category": "14_Motion",
+  "kind": "motion",
+  "mode": "bounce",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/14_Motion/163_Jump.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

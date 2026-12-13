@@ -1,0 +1,21 @@
+{
+  "id": "vfx_599",
+  "name": "Glass Prism",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "prism",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/25_3D/599_Glass_Prism.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

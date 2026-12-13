@@ -1,0 +1,21 @@
+{
+  "id": "vfx_360",
+  "name": "Glitch Reveal Wide",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "glitch",
+  "variant": 9,
+  "settings": {
+    "intensity": 70,
+    "speed": 80,
+    "density": 50,
+    "size": 89,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/360_Glitch_Reveal_Wide.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

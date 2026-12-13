@@ -1,0 +1,19 @@
+{
+  "id": "vfx_077",
+  "name": "Prism Refraction",
+  "category": "08_Light_Optical",
+  "mode": "prism",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "rainbow"
+  },
+  "path": "VFX/08_Light_Optical/077_Prism_Refraction.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

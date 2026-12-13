@@ -1,0 +1,21 @@
+{
+  "id": "vfx_267",
+  "name": "Cross Dissolve Soft",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "fade",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 65,
+    "density": 50,
+    "size": 71,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/267_Cross_Dissolve_Soft.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

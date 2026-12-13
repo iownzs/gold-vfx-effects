@@ -1,0 +1,19 @@
+{
+  "id": "vfx_106",
+  "name": "Spirit Aura",
+  "category": "11_Energy_Fantasy",
+  "mode": "smokevortex",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#9ce9ed"
+  },
+  "path": "VFX/11_Energy_Fantasy/106_Spirit_Aura.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

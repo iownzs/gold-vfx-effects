@@ -1,0 +1,21 @@
+{
+  "id": "vfx_346",
+  "name": "Blinds Diagonal",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "blinds",
+  "variant": 5,
+  "settings": {
+    "intensity": 70,
+    "speed": 60,
+    "density": 50,
+    "size": 65,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/346_Blinds_Diagonal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

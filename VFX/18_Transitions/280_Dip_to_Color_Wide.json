@@ -1,0 +1,21 @@
+{
+  "id": "vfx_280",
+  "name": "Dip to Color Wide",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 9,
+  "settings": {
+    "intensity": 70,
+    "speed": 80,
+    "density": 50,
+    "size": 89,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/18_Transitions/280_Dip_to_Color_Wide.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

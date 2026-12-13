@@ -1,0 +1,21 @@
+{
+  "id": "vfx_217",
+  "name": "Swirl Left",
+  "category": "16_Distortion",
+  "kind": "distortion",
+  "mode": "swirl",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/16_Distortion/217_Swirl_Left.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

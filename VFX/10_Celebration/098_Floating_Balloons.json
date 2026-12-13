@@ -1,0 +1,19 @@
+{
+  "id": "vfx_098",
+  "name": "Floating Balloons",
+  "category": "10_Celebration",
+  "mode": "balloon",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "rainbow"
+  },
+  "path": "VFX/10_Celebration/098_Floating_Balloons.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

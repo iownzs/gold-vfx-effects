@@ -1,0 +1,19 @@
+{
+  "id": "vfx_084",
+  "name": "Galaxy",
+  "category": "09_Space_Galaxy",
+  "mode": "galaxy",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#9a83ff"
+  },
+  "path": "VFX/09_Space_Galaxy/084_Galaxy.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

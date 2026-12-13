@@ -1,0 +1,21 @@
+{
+  "id": "vfx_652",
+  "name": "Flip Y",
+  "category": "26_Animations",
+  "kind": "animation",
+  "mode": "flip",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/26_Animations/652_Flip_Y.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_060",
+  "name": "Floating Feathers",
+  "category": "06_Nature",
+  "mode": "feather",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#f7f6e9"
+  },
+  "path": "VFX/06_Nature/060_Floating_Feathers.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_202",
+  "name": "VHS Tracking",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "vhs",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/15_Glitch/202_VHS_Tracking.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_349",
+  "name": "Blinds Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "blinds",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/349_Blinds_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

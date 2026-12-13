@@ -1,0 +1,19 @@
+{
+  "id": "vfx_020",
+  "name": "Wind Storm",
+  "category": "02_Weather",
+  "mode": "wind",
+  "settings": {
+    "intensity": 90,
+    "speed": 75,
+    "density": 90,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#c8d7dd"
+  },
+  "path": "VFX/02_Weather/020_Wind_Storm.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

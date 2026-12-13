@@ -1,0 +1,22 @@
+{
+  "id": "vfx_537",
+  "name": "AI Face Mask",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "face",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff",
+    "operation": "mask"
+  },
+  "path": "VFX/23_AI/537_AI_Face_Mask.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_347",
+  "name": "Blinds Soft",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "blinds",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 65,
+    "density": 50,
+    "size": 71,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/18_Transitions/347_Blinds_Soft.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

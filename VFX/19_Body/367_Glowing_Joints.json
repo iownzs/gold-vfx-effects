@@ -1,0 +1,21 @@
+{
+  "id": "vfx_367",
+  "name": "Glowing Joints",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "points",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/19_Body/367_Glowing_Joints.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

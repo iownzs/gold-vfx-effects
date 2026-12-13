@@ -1,0 +1,21 @@
+{
+  "id": "vfx_510",
+  "name": "Float Bounce",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "bounce",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/22_Text_Animations/510_Float_Bounce.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

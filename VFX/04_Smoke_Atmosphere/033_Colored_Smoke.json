@@ -1,0 +1,19 @@
+{
+  "id": "vfx_033",
+  "name": "Colored Smoke",
+  "category": "04_Smoke_Atmosphere",
+  "mode": "smoke",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ad64e5"
+  },
+  "path": "VFX/04_Smoke_Atmosphere/033_Colored_Smoke.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

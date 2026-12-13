@@ -1,0 +1,19 @@
+{
+  "id": "vfx_119",
+  "name": "Digital Rain",
+  "category": "12_Destruction_Special",
+  "mode": "digital",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#43f978"
+  },
+  "path": "VFX/12_Destruction_Special/119_Digital_Rain.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

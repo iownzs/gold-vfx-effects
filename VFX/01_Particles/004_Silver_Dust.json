@@ -1,0 +1,19 @@
+{
+  "id": "vfx_004",
+  "name": "Silver Dust",
+  "category": "01_Particles",
+  "mode": "dust",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#d8e7ef"
+  },
+  "path": "VFX/01_Particles/004_Silver_Dust.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

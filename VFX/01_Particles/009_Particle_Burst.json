@@ -1,0 +1,19 @@
+{
+  "id": "vfx_009",
+  "name": "Particle Burst",
+  "category": "01_Particles",
+  "mode": "burst",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffcf77"
+  },
+  "path": "VFX/01_Particles/009_Particle_Burst.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_276",
+  "name": "Dip to Color Diagonal",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 5,
+  "settings": {
+    "intensity": 70,
+    "speed": 60,
+    "density": 50,
+    "size": 65,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/276_Dip_to_Color_Diagonal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

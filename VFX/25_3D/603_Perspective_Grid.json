@@ -1,0 +1,21 @@
+{
+  "id": "vfx_603",
+  "name": "Perspective Grid",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "grid",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/25_3D/603_Perspective_Grid.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

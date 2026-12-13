@@ -1,0 +1,19 @@
+{
+  "id": "vfx_014",
+  "name": "Rain on Glass",
+  "category": "02_Weather",
+  "mode": "drops",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#b8dfff"
+  },
+  "path": "VFX/02_Weather/014_Rain_on_Glass.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

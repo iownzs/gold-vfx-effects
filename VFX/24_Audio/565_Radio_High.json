@@ -1,0 +1,21 @@
+{
+  "id": "vfx_565",
+  "name": "Radio High",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "highpass",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/24_Audio/565_Radio_High.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

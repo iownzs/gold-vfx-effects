@@ -1,0 +1,19 @@
+{
+  "id": "vfx_011",
+  "name": "Light Rain",
+  "category": "02_Weather",
+  "mode": "rain",
+  "settings": {
+    "intensity": 75,
+    "speed": 30,
+    "density": 30,
+    "size": 25,
+    "opacity": 50,
+    "glow": 65,
+    "color": "#a7c5df"
+  },
+  "path": "VFX/02_Weather/011_Light_Rain.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

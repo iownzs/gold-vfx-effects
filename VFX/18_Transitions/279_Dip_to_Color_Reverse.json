@@ -1,0 +1,21 @@
+{
+  "id": "vfx_279",
+  "name": "Dip to Color Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/18_Transitions/279_Dip_to_Color_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

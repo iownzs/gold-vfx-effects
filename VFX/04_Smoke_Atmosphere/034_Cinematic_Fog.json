@@ -1,0 +1,19 @@
+{
+  "id": "vfx_034",
+  "name": "Cinematic Fog",
+  "category": "04_Smoke_Atmosphere",
+  "mode": "fog",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#a8bdcd"
+  },
+  "path": "VFX/04_Smoke_Atmosphere/034_Cinematic_Fog.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

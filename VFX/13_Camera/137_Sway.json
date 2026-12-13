@@ -1,0 +1,21 @@
+{
+  "id": "vfx_137",
+  "name": "Sway",
+  "category": "13_Camera",
+  "kind": "camera",
+  "mode": "swing",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/13_Camera/137_Sway.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

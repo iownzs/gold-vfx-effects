@@ -1,0 +1,21 @@
+{
+  "id": "vfx_459",
+  "name": "Fire Gradient",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "gradient",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff7739"
+  },
+  "path": "VFX/21_Text/459_Fire_Gradient.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_045",
+  "name": "Electric Shock",
+  "category": "05_Lightning_Electricity",
+  "mode": "arc",
+  "settings": {
+    "intensity": 95,
+    "speed": 90,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffffff"
+  },
+  "path": "VFX/05_Lightning_Electricity/045_Electric_Shock.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

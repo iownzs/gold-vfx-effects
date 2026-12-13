@@ -1,0 +1,19 @@
+{
+  "id": "vfx_112",
+  "name": "Pixel Disintegration",
+  "category": "12_Destruction_Special",
+  "mode": "pixel",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#b6e2ff"
+  },
+  "path": "VFX/12_Destruction_Special/112_Pixel_Disintegration.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

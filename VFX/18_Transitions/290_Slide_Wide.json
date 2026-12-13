@@ -1,0 +1,21 @@
+{
+  "id": "vfx_290",
+  "name": "Slide Wide",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "slide",
+  "variant": 9,
+  "settings": {
+    "intensity": 70,
+    "speed": 80,
+    "density": 50,
+    "size": 89,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/290_Slide_Wide.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

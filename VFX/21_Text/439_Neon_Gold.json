@@ -1,0 +1,21 @@
+{
+  "id": "vfx_439",
+  "name": "Neon Gold",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "neon",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/21_Text/439_Neon_Gold.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

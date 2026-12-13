@@ -1,0 +1,21 @@
+{
+  "id": "vfx_339",
+  "name": "Spin Transition Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "spin",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/18_Transitions/339_Spin_Transition_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

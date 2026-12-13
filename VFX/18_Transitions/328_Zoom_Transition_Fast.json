@@ -1,0 +1,21 @@
+{
+  "id": "vfx_328",
+  "name": "Zoom Transition Fast",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "zoom",
+  "variant": 7,
+  "settings": {
+    "intensity": 70,
+    "speed": 70,
+    "density": 50,
+    "size": 77,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/328_Zoom_Transition_Fast.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

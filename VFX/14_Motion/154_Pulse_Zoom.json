@@ -1,0 +1,21 @@
+{
+  "id": "vfx_154",
+  "name": "Pulse Zoom",
+  "category": "14_Motion",
+  "kind": "motion",
+  "mode": "zoom",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/14_Motion/154_Pulse_Zoom.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

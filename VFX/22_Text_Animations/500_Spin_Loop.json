@@ -1,0 +1,21 @@
+{
+  "id": "vfx_500",
+  "name": "Spin Loop",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "rotate",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/22_Text_Animations/500_Spin_Loop.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

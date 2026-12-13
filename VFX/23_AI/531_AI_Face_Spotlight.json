@@ -1,0 +1,22 @@
+{
+  "id": "vfx_531",
+  "name": "AI Face Spotlight",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "face",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f",
+    "operation": "spot"
+  },
+  "path": "VFX/23_AI/531_AI_Face_Spotlight.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

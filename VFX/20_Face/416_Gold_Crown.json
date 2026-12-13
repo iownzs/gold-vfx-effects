@@ -1,0 +1,21 @@
+{
+  "id": "vfx_416",
+  "name": "Gold Crown",
+  "category": "20_Face",
+  "kind": "face",
+  "mode": "crown",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/20_Face/416_Gold_Crown.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

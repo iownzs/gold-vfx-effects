@@ -1,0 +1,21 @@
+{
+  "id": "vfx_336",
+  "name": "Spin Transition Diagonal",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "spin",
+  "variant": 5,
+  "settings": {
+    "intensity": 70,
+    "speed": 60,
+    "density": 50,
+    "size": 65,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/336_Spin_Transition_Diagonal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

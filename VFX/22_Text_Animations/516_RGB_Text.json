@@ -1,0 +1,21 @@
+{
+  "id": "vfx_516",
+  "name": "RGB Text",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "glitch",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/22_Text_Animations/516_RGB_Text.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

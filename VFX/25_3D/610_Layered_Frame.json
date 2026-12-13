@@ -1,0 +1,21 @@
+{
+  "id": "vfx_610",
+  "name": "Layered Frame",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "extrude",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/25_3D/610_Layered_Frame.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_562",
+  "name": "Underwater",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "lowpass",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/24_Audio/562_Underwater.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

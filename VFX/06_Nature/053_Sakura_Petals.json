@@ -1,0 +1,19 @@
+{
+  "id": "vfx_053",
+  "name": "Sakura Petals",
+  "category": "06_Nature",
+  "mode": "petal",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffb4ce"
+  },
+  "path": "VFX/06_Nature/053_Sakura_Petals.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

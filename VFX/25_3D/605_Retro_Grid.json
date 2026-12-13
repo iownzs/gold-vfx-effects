@@ -1,0 +1,21 @@
+{
+  "id": "vfx_605",
+  "name": "Retro Grid",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "grid",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/25_3D/605_Retro_Grid.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

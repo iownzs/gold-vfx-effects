@@ -1,0 +1,21 @@
+{
+  "id": "vfx_386",
+  "name": "Hand Glow",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "hands",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/19_Body/386_Hand_Glow.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

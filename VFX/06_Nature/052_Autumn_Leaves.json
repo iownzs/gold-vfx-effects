@@ -1,0 +1,19 @@
+{
+  "id": "vfx_052",
+  "name": "Autumn Leaves",
+  "category": "06_Nature",
+  "mode": "leaf",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#dc812d"
+  },
+  "path": "VFX/06_Nature/052_Autumn_Leaves.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

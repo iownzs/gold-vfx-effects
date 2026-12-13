@@ -1,0 +1,21 @@
+{
+  "id": "vfx_332",
+  "name": "Spin Transition Right",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "spin",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/332_Spin_Transition_Right.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

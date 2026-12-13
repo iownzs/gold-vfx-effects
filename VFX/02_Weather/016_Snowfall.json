@@ -1,0 +1,19 @@
+{
+  "id": "vfx_016",
+  "name": "Snowfall",
+  "category": "02_Weather",
+  "mode": "snow",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffffff"
+  },
+  "path": "VFX/02_Weather/016_Snowfall.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

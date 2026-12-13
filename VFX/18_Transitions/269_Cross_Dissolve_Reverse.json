@@ -1,0 +1,21 @@
+{
+  "id": "vfx_269",
+  "name": "Cross Dissolve Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "fade",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/269_Cross_Dissolve_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

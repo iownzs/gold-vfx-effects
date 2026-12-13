@@ -1,0 +1,19 @@
+{
+  "id": "vfx_029",
+  "name": "Flame Burst",
+  "category": "03_Fire",
+  "mode": "burst",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff7e28"
+  },
+  "path": "VFX/03_Fire/029_Flame_Burst.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

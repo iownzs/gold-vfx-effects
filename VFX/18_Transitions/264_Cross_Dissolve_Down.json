@@ -1,0 +1,21 @@
+{
+  "id": "vfx_264",
+  "name": "Cross Dissolve Down",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "fade",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/264_Cross_Dissolve_Down.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

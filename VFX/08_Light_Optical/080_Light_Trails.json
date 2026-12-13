@@ -1,0 +1,19 @@
+{
+  "id": "vfx_080",
+  "name": "Light Trails",
+  "category": "08_Light_Optical",
+  "mode": "trail",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#a3d8ff"
+  },
+  "path": "VFX/08_Light_Optical/080_Light_Trails.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

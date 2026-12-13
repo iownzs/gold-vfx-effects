@@ -1,0 +1,19 @@
+{
+  "id": "vfx_043",
+  "name": "Electric Sparks",
+  "category": "05_Lightning_Electricity",
+  "mode": "spark",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#70baff"
+  },
+  "path": "VFX/05_Lightning_Electricity/043_Electric_Sparks.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

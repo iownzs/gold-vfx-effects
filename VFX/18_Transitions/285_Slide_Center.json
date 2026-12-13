@@ -1,0 +1,21 @@
+{
+  "id": "vfx_285",
+  "name": "Slide Center",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "slide",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/285_Slide_Center.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

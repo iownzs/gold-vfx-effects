@@ -1,0 +1,21 @@
+{
+  "id": "vfx_170",
+  "name": "Black Strobe",
+  "category": "14_Motion",
+  "kind": "motion",
+  "mode": "strobe",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#121212"
+  },
+  "path": "VFX/14_Motion/170_Black_Strobe.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

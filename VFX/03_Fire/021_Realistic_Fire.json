@@ -1,0 +1,19 @@
+{
+  "id": "vfx_021",
+  "name": "Realistic Fire",
+  "category": "03_Fire",
+  "mode": "flame",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff751e"
+  },
+  "path": "VFX/03_Fire/021_Realistic_Fire.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

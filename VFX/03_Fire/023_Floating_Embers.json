@@ -1,0 +1,19 @@
+{
+  "id": "vfx_023",
+  "name": "Floating Embers",
+  "category": "03_Fire",
+  "mode": "ember",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ff6c25"
+  },
+  "path": "VFX/03_Fire/023_Floating_Embers.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

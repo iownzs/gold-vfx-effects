@@ -1,0 +1,21 @@
+{
+  "id": "vfx_491",
+  "name": "Pop In",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "scale",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/22_Text_Animations/491_Pop_In.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

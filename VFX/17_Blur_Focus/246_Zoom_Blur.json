@@ -1,0 +1,21 @@
+{
+  "id": "vfx_246",
+  "name": "Zoom Blur",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "radial",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/17_Blur_Focus/246_Zoom_Blur.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

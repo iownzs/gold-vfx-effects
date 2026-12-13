@@ -1,0 +1,21 @@
+{
+  "id": "vfx_404",
+  "name": "Cat Ears",
+  "category": "20_Face",
+  "kind": "face",
+  "mode": "ears",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/20_Face/404_Cat_Ears.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

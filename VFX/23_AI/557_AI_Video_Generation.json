@@ -1,0 +1,30 @@
+{
+  "id": "vfx_557",
+  "name": "AI Video Generation",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "external",
+  "variant": 26,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff",
+    "operation": "generate"
+  },
+  "path": "VFX/23_AI/557_AI_Video_Generation.json",
+  "version": 2,
+  "status": "external_model_required",
+  "implementation": "model_adapter_template",
+  "requirements": {
+    "provider": "not configured",
+    "operation": "generate",
+    "input": "image or video frames",
+    "output": "processed image or video frames",
+    "model": "user-supplied compatible model",
+    "preview": "disabled"
+  }
+}

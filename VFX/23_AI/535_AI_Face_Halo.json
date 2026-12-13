@@ -1,0 +1,22 @@
+{
+  "id": "vfx_535",
+  "name": "AI Face Halo",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "face",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0",
+    "operation": "halo"
+  },
+  "path": "VFX/23_AI/535_AI_Face_Halo.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_206",
+  "name": "Color Shift",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "offset",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/15_Glitch/206_Color_Shift.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

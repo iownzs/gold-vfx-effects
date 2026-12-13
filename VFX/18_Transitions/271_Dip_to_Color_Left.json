@@ -1,0 +1,21 @@
+{
+  "id": "vfx_271",
+  "name": "Dip to Color Left",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "dip",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/18_Transitions/271_Dip_to_Color_Left.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

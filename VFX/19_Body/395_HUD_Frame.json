@@ -1,0 +1,21 @@
+{
+  "id": "vfx_395",
+  "name": "HUD Frame",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "box",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/19_Body/395_HUD_Frame.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

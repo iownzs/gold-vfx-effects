@@ -1,0 +1,21 @@
+{
+  "id": "vfx_307",
+  "name": "Linear Wipe Soft",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "wipe",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 65,
+    "density": 50,
+    "size": 71,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/18_Transitions/307_Linear_Wipe_Soft.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_076",
+  "name": "Golden Glow",
+  "category": "08_Light_Optical",
+  "mode": "glow",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffc45a"
+  },
+  "path": "VFX/08_Light_Optical/076_Golden_Glow.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_019",
+  "name": "Hailstorm",
+  "category": "02_Weather",
+  "mode": "hail",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#deefff"
+  },
+  "path": "VFX/02_Weather/019_Hailstorm.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

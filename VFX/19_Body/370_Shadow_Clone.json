@@ -1,0 +1,21 @@
+{
+  "id": "vfx_370",
+  "name": "Shadow Clone",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "trail",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/19_Body/370_Shadow_Clone.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

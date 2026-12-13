@@ -1,0 +1,21 @@
+{
+  "id": "vfx_496",
+  "name": "Spin In",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "rotate",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/22_Text_Animations/496_Spin_In.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "vfx_556",
+  "name": "AI Face Swap",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "external",
+  "variant": 25,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f",
+    "operation": "swap"
+  },
+  "path": "VFX/23_AI/556_AI_Face_Swap.json",
+  "version": 2,
+  "status": "external_model_required",
+  "implementation": "model_adapter_template",
+  "requirements": {
+    "provider": "not configured",
+    "operation": "swap",
+    "input": "image or video frames",
+    "output": "processed image or video frames",
+    "model": "user-supplied compatible model",
+    "preview": "disabled"
+  }
+}

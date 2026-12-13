@@ -1,0 +1,21 @@
+{
+  "id": "vfx_473",
+  "name": "3D Blue",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "extrude",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/21_Text/473_3D_Blue.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

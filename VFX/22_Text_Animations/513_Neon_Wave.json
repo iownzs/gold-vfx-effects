@@ -1,0 +1,21 @@
+{
+  "id": "vfx_513",
+  "name": "Neon Wave",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "wave",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/22_Text_Animations/513_Neon_Wave.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

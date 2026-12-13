@@ -1,0 +1,21 @@
+{
+  "id": "vfx_359",
+  "name": "Glitch Reveal Reverse",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "glitch",
+  "variant": 8,
+  "settings": {
+    "intensity": 70,
+    "speed": 75,
+    "density": 50,
+    "size": 83,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/359_Glitch_Reveal_Reverse.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

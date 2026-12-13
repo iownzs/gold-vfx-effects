@@ -1,0 +1,19 @@
+{
+  "id": "vfx_078",
+  "name": "Light Sweep",
+  "category": "08_Light_Optical",
+  "mode": "sweep",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffffff"
+  },
+  "path": "VFX/08_Light_Optical/078_Light_Sweep.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

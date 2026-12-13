@@ -1,0 +1,19 @@
+{
+  "id": "vfx_058",
+  "name": "Pollen Particles",
+  "category": "06_Nature",
+  "mode": "dust",
+  "settings": {
+    "intensity": 75,
+    "speed": 30,
+    "density": 30,
+    "size": 25,
+    "opacity": 50,
+    "glow": 65,
+    "color": "#e6cc80"
+  },
+  "path": "VFX/06_Nature/058_Pollen_Particles.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

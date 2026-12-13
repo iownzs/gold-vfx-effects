@@ -1,0 +1,21 @@
+{
+  "id": "vfx_502",
+  "name": "Fast Type",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "type",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/22_Text_Animations/502_Fast_Type.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

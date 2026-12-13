@@ -1,0 +1,19 @@
+{
+  "id": "vfx_025",
+  "name": "Green Flame",
+  "category": "03_Fire",
+  "mode": "flame",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#38f092"
+  },
+  "path": "VFX/03_Fire/025_Green_Flame.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

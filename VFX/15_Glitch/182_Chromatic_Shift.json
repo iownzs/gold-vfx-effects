@@ -1,0 +1,21 @@
+{
+  "id": "vfx_182",
+  "name": "Chromatic Shift",
+  "category": "15_Glitch",
+  "kind": "glitch",
+  "mode": "rgb",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/15_Glitch/182_Chromatic_Shift.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

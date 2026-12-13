@@ -1,0 +1,19 @@
+{
+  "id": "vfx_012",
+  "name": "Heavy Rain",
+  "category": "02_Weather",
+  "mode": "rain",
+  "settings": {
+    "intensity": 90,
+    "speed": 75,
+    "density": 90,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#a7c5df"
+  },
+  "path": "VFX/02_Weather/012_Heavy_Rain.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

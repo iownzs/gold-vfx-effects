@@ -1,0 +1,21 @@
+{
+  "id": "vfx_139",
+  "name": "Camera Bounce",
+  "category": "13_Camera",
+  "kind": "camera",
+  "mode": "bounce",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/13_Camera/139_Camera_Bounce.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

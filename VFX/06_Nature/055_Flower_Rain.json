@@ -1,0 +1,19 @@
+{
+  "id": "vfx_055",
+  "name": "Flower Rain",
+  "category": "06_Nature",
+  "mode": "flower",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffbfe0"
+  },
+  "path": "VFX/06_Nature/055_Flower_Rain.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

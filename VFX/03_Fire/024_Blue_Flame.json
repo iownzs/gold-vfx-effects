@@ -1,0 +1,19 @@
+{
+  "id": "vfx_024",
+  "name": "Blue Flame",
+  "category": "03_Fire",
+  "mode": "flame",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#2198ff"
+  },
+  "path": "VFX/03_Fire/024_Blue_Flame.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

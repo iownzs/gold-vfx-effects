@@ -1,0 +1,19 @@
+{
+  "id": "vfx_003",
+  "name": "Golden Dust",
+  "category": "01_Particles",
+  "mode": "dust",
+  "settings": {
+    "intensity": 41,
+    "speed": 91,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#eab94f"
+  },
+  "path": "VFX/01_Particles/003_Golden_Dust.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

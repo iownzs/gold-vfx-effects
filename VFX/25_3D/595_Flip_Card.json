@@ -1,0 +1,21 @@
+{
+  "id": "vfx_595",
+  "name": "Flip Card",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "card",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/25_3D/595_Flip_Card.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

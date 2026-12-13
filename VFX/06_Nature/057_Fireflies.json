@@ -1,0 +1,19 @@
+{
+  "id": "vfx_057",
+  "name": "Fireflies",
+  "category": "06_Nature",
+  "mode": "firefly",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#d8ff72"
+  },
+  "path": "VFX/06_Nature/057_Fireflies.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

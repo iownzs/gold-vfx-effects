@@ -1,0 +1,21 @@
+{
+  "id": "vfx_225",
+  "name": "Pinch",
+  "category": "16_Distortion",
+  "kind": "distortion",
+  "mode": "fish",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/16_Distortion/225_Pinch.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

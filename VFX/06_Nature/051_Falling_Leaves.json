@@ -1,0 +1,19 @@
+{
+  "id": "vfx_051",
+  "name": "Falling Leaves",
+  "category": "06_Nature",
+  "mode": "leaf",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#80a94d"
+  },
+  "path": "VFX/06_Nature/051_Falling_Leaves.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

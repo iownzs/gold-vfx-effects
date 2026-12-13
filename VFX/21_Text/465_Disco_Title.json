@@ -1,0 +1,21 @@
+{
+  "id": "vfx_465",
+  "name": "Disco Title",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "retro",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/21_Text/465_Disco_Title.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

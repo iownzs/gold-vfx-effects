@@ -1,0 +1,21 @@
+{
+  "id": "vfx_150",
+  "name": "Focus Zoom",
+  "category": "13_Camera",
+  "kind": "camera",
+  "mode": "focus",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/13_Camera/150_Focus_Zoom.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

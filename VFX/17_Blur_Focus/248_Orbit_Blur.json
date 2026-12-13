@@ -1,0 +1,21 @@
+{
+  "id": "vfx_248",
+  "name": "Orbit Blur",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "spin",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/17_Blur_Focus/248_Orbit_Blur.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

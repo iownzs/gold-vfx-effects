@@ -1,0 +1,21 @@
+{
+  "id": "vfx_572",
+  "name": "Slapback",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "delay",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#eab94f"
+  },
+  "path": "VFX/24_Audio/572_Slapback.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

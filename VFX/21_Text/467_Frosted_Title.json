@@ -1,0 +1,21 @@
+{
+  "id": "vfx_467",
+  "name": "Frosted Title",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "glass",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/21_Text/467_Frosted_Title.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

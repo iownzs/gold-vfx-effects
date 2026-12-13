@@ -1,0 +1,21 @@
+{
+  "id": "vfx_253",
+  "name": "Focus Spot",
+  "category": "17_Blur_Focus",
+  "kind": "blur",
+  "mode": "focus",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/17_Blur_Focus/253_Focus_Spot.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

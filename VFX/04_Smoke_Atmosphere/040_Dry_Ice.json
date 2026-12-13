@@ -1,0 +1,19 @@
+{
+  "id": "vfx_040",
+  "name": "Dry Ice",
+  "category": "04_Smoke_Atmosphere",
+  "mode": "groundfog",
+  "settings": {
+    "intensity": 75,
+    "speed": 20,
+    "density": 85,
+    "size": 40,
+    "opacity": 90,
+    "glow": 65,
+    "color": "#e5f7ff"
+  },
+  "path": "VFX/04_Smoke_Atmosphere/040_Dry_Ice.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_584",
+  "name": "Stereo Orbit",
+  "category": "24_Audio",
+  "kind": "audio",
+  "mode": "pan",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/24_Audio/584_Stereo_Orbit.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "web_audio"
+}

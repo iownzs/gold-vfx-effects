@@ -1,0 +1,21 @@
+{
+  "id": "vfx_512",
+  "name": "Ocean Wave",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "wave",
+  "variant": 1,
+  "settings": {
+    "intensity": 70,
+    "speed": 40,
+    "density": 50,
+    "size": 41,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/22_Text_Animations/512_Ocean_Wave.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

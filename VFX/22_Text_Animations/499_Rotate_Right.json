@@ -1,0 +1,21 @@
+{
+  "id": "vfx_499",
+  "name": "Rotate Right",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "rotate",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/22_Text_Animations/499_Rotate_Right.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_071",
+  "name": "Lens Flare",
+  "category": "08_Light_Optical",
+  "mode": "flare",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffcb87"
+  },
+  "path": "VFX/08_Light_Optical/071_Lens_Flare.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_440",
+  "name": "Neon Purple",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "neon",
+  "variant": 4,
+  "settings": {
+    "intensity": 70,
+    "speed": 55,
+    "density": 50,
+    "size": 59,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/21_Text/440_Neon_Purple.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_444",
+  "name": "Bronze",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "metal",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#bc8050"
+  },
+  "path": "VFX/21_Text/444_Bronze.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_649",
+  "name": "Rocking",
+  "category": "26_Animations",
+  "kind": "animation",
+  "mode": "swing",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/26_Animations/649_Rocking.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

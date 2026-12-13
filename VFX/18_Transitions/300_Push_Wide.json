@@ -1,0 +1,21 @@
+{
+  "id": "vfx_300",
+  "name": "Push Wide",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "push",
+  "variant": 9,
+  "settings": {
+    "intensity": 70,
+    "speed": 80,
+    "density": 50,
+    "size": 89,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/300_Push_Wide.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

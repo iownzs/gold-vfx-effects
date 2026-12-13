@@ -1,0 +1,21 @@
+{
+  "id": "vfx_436",
+  "name": "Neon Pink",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "neon",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/21_Text/436_Neon_Pink.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

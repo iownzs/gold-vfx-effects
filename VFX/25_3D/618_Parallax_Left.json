@@ -1,0 +1,21 @@
+{
+  "id": "vfx_618",
+  "name": "Parallax Left",
+  "category": "25_3D",
+  "kind": "three",
+  "mode": "parallax",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/25_3D/618_Parallax_Left.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

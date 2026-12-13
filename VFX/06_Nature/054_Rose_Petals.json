@@ -1,0 +1,19 @@
+{
+  "id": "vfx_054",
+  "name": "Rose Petals",
+  "category": "06_Nature",
+  "mode": "petal",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ef3158"
+  },
+  "path": "VFX/06_Nature/054_Rose_Petals.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

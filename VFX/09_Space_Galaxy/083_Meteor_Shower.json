@@ -1,0 +1,19 @@
+{
+  "id": "vfx_083",
+  "name": "Meteor Shower",
+  "category": "09_Space_Galaxy",
+  "mode": "shoot",
+  "settings": {
+    "intensity": 90,
+    "speed": 85,
+    "density": 90,
+    "size": 65,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffb86c"
+  },
+  "path": "VFX/09_Space_Galaxy/083_Meteor_Shower.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

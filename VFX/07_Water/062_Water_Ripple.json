@@ -1,0 +1,19 @@
+{
+  "id": "vfx_062",
+  "name": "Water Ripple",
+  "category": "07_Water",
+  "mode": "ripple",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#a8e6ff"
+  },
+  "path": "VFX/07_Water/062_Water_Ripple.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

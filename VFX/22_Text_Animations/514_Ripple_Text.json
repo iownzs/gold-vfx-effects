@@ -1,0 +1,21 @@
+{
+  "id": "vfx_514",
+  "name": "Ripple Text",
+  "category": "22_Text_Animations",
+  "kind": "textanim",
+  "mode": "wave",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/22_Text_Animations/514_Ripple_Text.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

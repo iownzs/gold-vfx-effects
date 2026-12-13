@@ -1,0 +1,21 @@
+{
+  "id": "vfx_399",
+  "name": "Neon Wings",
+  "category": "19_Body",
+  "kind": "body",
+  "mode": "wings",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/19_Body/399_Neon_Wings.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

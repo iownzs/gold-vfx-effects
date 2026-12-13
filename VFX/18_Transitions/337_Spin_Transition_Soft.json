@@ -1,0 +1,21 @@
+{
+  "id": "vfx_337",
+  "name": "Spin Transition Soft",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "spin",
+  "variant": 6,
+  "settings": {
+    "intensity": 70,
+    "speed": 65,
+    "density": 50,
+    "size": 71,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#a77aff"
+  },
+  "path": "VFX/18_Transitions/337_Spin_Transition_Soft.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

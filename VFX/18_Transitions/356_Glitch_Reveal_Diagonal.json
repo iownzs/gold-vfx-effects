@@ -1,0 +1,21 @@
+{
+  "id": "vfx_356",
+  "name": "Glitch Reveal Diagonal",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "glitch",
+  "variant": 5,
+  "settings": {
+    "intensity": 70,
+    "speed": 60,
+    "density": 50,
+    "size": 65,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/18_Transitions/356_Glitch_Reveal_Diagonal.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vfx_035",
+  "name": "Ground Fog",
+  "category": "04_Smoke_Atmosphere",
+  "mode": "groundfog",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#e5edf3"
+  },
+  "path": "VFX/04_Smoke_Atmosphere/035_Ground_Fog.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vfx_449",
+  "name": "Double Outline",
+  "category": "21_Text",
+  "kind": "text",
+  "mode": "stroke",
+  "variant": 3,
+  "settings": {
+    "intensity": 70,
+    "speed": 50,
+    "density": 50,
+    "size": 53,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#58c8ff"
+  },
+  "path": "VFX/21_Text/449_Double_Outline.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

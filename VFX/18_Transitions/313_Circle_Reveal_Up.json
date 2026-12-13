@@ -1,0 +1,21 @@
+{
+  "id": "vfx_313",
+  "name": "Circle Reveal Up",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "circle",
+  "variant": 2,
+  "settings": {
+    "intensity": 70,
+    "speed": 45,
+    "density": 50,
+    "size": 47,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#ff4d9b"
+  },
+  "path": "VFX/18_Transitions/313_Circle_Reveal_Up.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

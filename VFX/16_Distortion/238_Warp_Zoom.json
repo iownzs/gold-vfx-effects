@@ -1,0 +1,21 @@
+{
+  "id": "vfx_238",
+  "name": "Warp Zoom",
+  "category": "16_Distortion",
+  "kind": "distortion",
+  "mode": "warp",
+  "variant": 0,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0"
+  },
+  "path": "VFX/16_Distortion/238_Warp_Zoom.json",
+  "version": 2,
+  "status": "local_preview",
+  "implementation": "canvas_2d"
+}

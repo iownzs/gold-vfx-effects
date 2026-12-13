@@ -1,0 +1,22 @@
+{
+  "id": "vfx_540",
+  "name": "AI Face Glasses",
+  "category": "23_AI",
+  "kind": "ai",
+  "mode": "face",
+  "variant": 9,
+  "settings": {
+    "intensity": 70,
+    "speed": 35,
+    "density": 50,
+    "size": 35,
+    "opacity": 90,
+    "glow": 45,
+    "color": "#75f5b0",
+    "operation": "glasses"
+  },
+  "path": "VFX/23_AI/540_AI_Face_Glasses.json",
+  "version": 2,
+  "status": "optional_tracking",
+  "implementation": "canvas_2d"
+}

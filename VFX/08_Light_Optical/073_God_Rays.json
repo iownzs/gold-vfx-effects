@@ -1,0 +1,19 @@
+{
+  "id": "vfx_073",
+  "name": "God Rays",
+  "category": "08_Light_Optical",
+  "mode": "rays",
+  "settings": {
+    "intensity": 75,
+    "speed": 50,
+    "density": 60,
+    "size": 40,
+    "opacity": 85,
+    "glow": 65,
+    "color": "#ffe9aa"
+  },
+  "path": "VFX/08_Light_Optical/073_God_Rays.json",
+  "version": 1,
+  "status": "local_preview",
+  "kind": "legacy_vfx"
+}
