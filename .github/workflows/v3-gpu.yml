@@ -19,3 +19,5 @@ jobs:
       - run: node tests/v3-gpu.cjs
 
       - run: node tests/v3-pro.cjs
+
+      - run: node tests/v3-remaining.cjs
