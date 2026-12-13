@@ -6,9 +6,9 @@ glitch:{rgb:1,offset:1,vhs:2,blocks:3,datamosh:3,scan:4,noise:5,tear:6,pixel:7,i
 distortion:{wave:9,heat:10,ripple:11,swirl:12,fish:13,warp:14,stretch:15,mirror:16,kaleido:17,shear:18},
 blur:{gauss:19,direction:20,radial:21,spin:22,edge:23,tilt:24,focus:25,pixel:7,glow:26,trail:20},
 transition:{fade:30,dip:31,slide:32,push:33,wipe:34,circle:35,zoom:36,spin:37,blinds:38,glitch:39},
-camera:{zoom:40,pan:41,tilt:42,roll:43,shake:44,swing:45,bounce:46,whip:47,focus:25},
-motion:{zoom:40,shake:44,spin:43,bounce:46,pan:41,blur:20,trail:20},
-animation:{scale:40,rotate:43,bounce:46,swing:45,shake:44,pulse:48},
+camera:{zoom:40,pan:41,tilt:42,roll:43,shake:44,swing:45,bounce:46,whip:47,focus:25,perspective:70},
+motion:{zoom:40,shake:44,spin:43,bounce:46,pan:41,blur:20,trail:20,strobe:71,mirror:72},
+animation:{scale:40,rotate:43,bounce:46,swing:45,shake:44,pulse:48,fade:73,slide:74,flip:75,reveal:76},
 legacy_vfx:{ripple:11,heat:10,distort:10,bloom:26,glow:26,caustic:49,underwater:50,prism:1,blackhole:12,rain:60,storm:60,snow:61,blizzard:61,hail:61,float:62,dust:62,glitter:62,spark:63,ember:63,firefly:63,smoke:64,fog:64,groundfog:65,haze:64,flame:66,wind:67,sand:67}
 };
 const vertex='#version 300 es\nout vec2 uv;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}';
@@ -105,6 +105,16 @@ else if(mode>=60&&mode<=67){
   float strength=clamp((alpha+halo*glow)*a,0.,.96);
   if(mode==63||mode==62)outc.rgb=1.-(1.-base.rgb)*(1.-clamp(color*strength,0.,1.));else outc.rgb=mix(base.rgb,color,strength);
  }
+}
+
+
+else if(mode>=70&&mode<=76){
+ if(mode==70){float skew=sin(time)*.25*a*sg;vec2 q=.5+vec2(d.x/(1.+skew*d.y),d.y+skew*d.x)/(1.+a*.12);outc=src(q);}
+ if(mode==71){float flash=smoothstep(.88,.99,ph);vec3 tint=variant==0?vec3(1):variant==1?vec3(0):color;outc.rgb=mix(base.rgb,tint,a*flash);}
+ if(mode==72){vec3 total=base.rgb;float weight=1.;for(int i=1;i<=3;i++){if(i>variant+1)break;float q=float(i),k=a*.35/q;total+=src(p+vec2(sin(time*2.-q)*.045*q,0)).rgb*k;weight+=k;}outc.rgb=total/weight;}
+ if(mode==73){float q=variant==1?1.-ph:ph;if(variant>=3)q=pow(q,5.);outc.rgb=mix(base.rgb,variant>=3?vec3(1):vec3(0),a*q);}
+ if(mode==74||mode==75||mode==76){vec2 dir=variant==0?vec2(1,0):variant==1?vec2(-1,0):variant==2?vec2(0,1):variant==3?vec2(0,-1):vec2(.707,.707);float q=smoothstep(0.,1.,ph);vec2 b=p;if(mode==74)b=p+dir*(1.-q)*a;if(mode==75){float k=max(.015,abs(cos(time*2.)));if(variant==1)b.y=.5+d.y/k;else b.x=.5+d.x/k;}
+ bool inside=all(greaterThanEqual(b,vec2(0)))&&all(lessThanEqual(b,vec2(1)));float reveal=mode==76?smoothstep(q-.005,q+.005,variant==4?abs(d.x)*2.:dot(d,dir)+.5):0.;outc=mix(inside?src(b):vec4(0,0,0,1),vec4(0,0,0,1),a*reveal);}
 }
 
 frag=clamp(outc,0.,1.);
