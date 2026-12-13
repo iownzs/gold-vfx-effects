@@ -1,0 +1,12 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),{chromium}=require('playwright');
+(async()=>{const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});try{
+const page=await browser.newPage();await page.setContent('<canvas id="src" width="160" height="90"></canvas><canvas id="out" width="160" height="90"></canvas>');for(const f of ['pro.js','media-pro.js'])await page.addScriptTag({path:f});
+const catalog=JSON.parse(fs.readFileSync('catalog.json','utf8'));
+const result=await page.evaluate(async ({vfx})=>{const src=document.querySelector('#src'),out=document.querySelector('#out'),a=src.getContext('2d'),c=out.getContext('2d');a.fillStyle='#324761';a.fillRect(0,0,160,90);a.fillStyle='#edc78c';a.fillRect(50,20,60,50);let n=0,frames=0,changed=0;
+const baseline=Array.from(a.getImageData(0,0,160,90).data);
+for(const p of vfx.filter(GoldPro.supports)){n++;let different=false;for(const t of [.2,.71,1.3]){c.drawImage(src,0,0);if(!GoldPro.render(c,p,t,src,{text:'GOLD'}))throw Error(p.id+' unsupported');const px=c.getImageData(0,0,160,90).data;if(px.some((x,i)=>x!==baseline[i]))different=true;frames++;}if(different)changed++;}
+const mask={width:16,height:9,data:Float32Array.from({length:144},(_,i)=>i%16>=5&&i%16<11?1:0)};const maskModes=['blur','remove','outline','aura','trail'];for(const op of maskModes){c.drawImage(src,0,0);if(!GoldMedia.segment(c,src,mask,op,{settings:{intensity:100,opacity:100}}))throw Error(op);if(op==='remove'){if(c.getImageData(0,0,1,1).data[3]!==0||c.getImageData(80,45,1,1).data[3]!==255)throw Error('Incorrect mask alpha');}}
+const recording=await new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(Error('Recording timeout')),9000),tick=setInterval(()=>{c.fillStyle='#'+Math.floor(Math.random()*0xffffff).toString(16).padStart(6,'0');c.fillRect(0,0,160,90)},50);function end(){clearTimeout(timer);clearInterval(tick)}try{GoldMedia.record(out,{fps:24,seconds:1,onDone:b=>{end();resolve({size:b.size,type:b.type})},onError:e=>{end();reject(e)}})}catch(e){end();reject(e)}});
+return {n,frames,changed,maskModes:maskModes.length,recording};},{vfx:catalog.vfx});
+assert.equal(result.n,130);assert.equal(result.frames,390);assert.equal(result.changed,130);assert.equal(result.maskModes,5);assert.ok(result.recording.size>0);
+console.log(JSON.stringify(result));}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});
