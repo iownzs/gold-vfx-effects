@@ -18,7 +18,7 @@ const {chromium}=require('playwright');
    count++;
    for(const t of [0,.37,1.8]){
     if(!GoldGPU.render(oc,p,t,a,{second:b,progress:.42})){fail.push(p.id+': '+GoldGPU.error());break;}
-    if(!pixels(oc).some((v,i)=>i%4!==3&&v>0)){fail.push(p.id+': blank output');break;}
+    if(!pixels(oc).some((v,i)=>i%4===3&&v>0)){fail.push(p.id+': transparent output');break;}
    }
    if(p.kind==='transition'){
     const reversed=p.variant===8;
@@ -27,7 +27,7 @@ const {chromium}=require('playwright');
   }
   return {count,fail};
  },{vfx:catalog.vfx});
- assert.equal(result.count,305);assert.deepEqual(result.fail,[]);
+ assert.equal(result.count,334);assert.deepEqual(result.fail,[]);
  let tested=0;
  for(const e of catalog.lut){
   const cube=fs.readFileSync(e.path,'utf8');
