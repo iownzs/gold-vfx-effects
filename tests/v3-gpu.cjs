@@ -27,7 +27,7 @@ const {chromium}=require('playwright');
   }
   return {count,fail};
  },{vfx:catalog.vfx});
- assert.equal(result.count,268);assert.deepEqual(result.fail,[]);
+ assert.equal(result.count,305);assert.deepEqual(result.fail,[]);
  let tested=0;
  for(const e of catalog.lut){
   const cube=fs.readFileSync(e.path,'utf8');
