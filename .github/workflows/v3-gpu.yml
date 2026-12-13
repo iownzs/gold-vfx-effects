@@ -17,3 +17,5 @@ jobs:
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install --with-deps chromium
       - run: node tests/v3-gpu.cjs
+
+      - run: node tests/v3-pro.cjs
