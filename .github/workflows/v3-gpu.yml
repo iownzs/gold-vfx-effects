@@ -1,7 +1,7 @@
-name: V3 GPU validation
+name: V4 hybrid validation
 on:
   push:
-    branches: [v3-gpu-engine]
+    branches: [v4-hybrid-engine]
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,3 +22,5 @@ jobs:
 
       - run: node tests/v3-remaining.cjs
       - run: python3 tools/check_calibration.py
+
+      - run: node tests/v4-hybrid.cjs
