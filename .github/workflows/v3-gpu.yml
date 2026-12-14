@@ -24,3 +24,5 @@ jobs:
       - run: python3 tools/check_calibration.py
 
       - run: node tests/v4-hybrid.cjs
+
+      - run: node tests/v4-environment.cjs
