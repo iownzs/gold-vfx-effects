@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 1,
+  "counts": {
+    "v4-physics": 53,
+    "v3-inherited": 48,
+    "v4-atmosphere": 19
+  },
+  "entries": [
+    {
+      "id": "vfx_001",
+      "name": "Floating Particles",
+      "mode": "float",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_002",
+      "name": "Dust Particles",
+      "mode": "dust",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_003",
+      "name": "Golden Dust",
+      "mode": "dust",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_004",
+      "name": "Silver Dust",
+      "mode": "dust",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_005",
+      "name": "Magic Dust",
+      "mode": "spark",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_006",
+      "name": "Pixie Dust",
+      "mode": "spark",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_007",
+      "name": "Glitter",
+      "mode": "glitter",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_008",
+      "name": "Glitter Rain",
+      "mode": "fall",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_009",
+      "name": "Particle Burst",
+      "mode": "burst",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_010",
+      "name": "Particle Vortex",
+      "mode": "vortex",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_011",
+      "name": "Light Rain",
+      "mode": "rain",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_012",
+      "name": "Heavy Rain",
+      "mode": "rain",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_013",
+      "name": "Rainstorm",
+      "mode": "storm",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_014",
+      "name": "Rain on Glass",
+      "mode": "drops",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_015",
+      "name": "Drizzle",
+      "mode": "rain",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_016",
+      "name": "Snowfall",
+      "mode": "snow",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_017",
+      "name": "Heavy Snow",
+      "mode": "snow",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_018",
+      "name": "Blizzard",
+      "mode": "blizzard",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_019",
+      "name": "Hailstorm",
+      "mode": "hail",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_020",
+      "name": "Wind Storm",
+      "mode": "wind",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_021",
+      "name": "Realistic Fire",
+      "mode": "flame",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_022",
+      "name": "Fire Sparks",
+      "mode": "spark",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_023",
+      "name": "Floating Embers",
+      "mode": "ember",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_024",
+      "name": "Blue Flame",
+      "mode": "flame",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_025",
+      "name": "Green Flame",
+      "mode": "flame",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_026",
+      "name": "Purple Flame",
+      "mode": "flame",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_027",
+      "name": "Rainbow Fire",
+      "mode": "flame",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_028",
+      "name": "Fire Ring",
+      "mode": "ring",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_029",
+      "name": "Flame Burst",
+      "mode": "burst",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_030",
+      "name": "Fire Trail",
+      "mode": "trail",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_031",
+      "name": "White Smoke",
+      "mode": "smoke",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_032",
+      "name": "Black Smoke",
+      "mode": "smoke",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_033",
+      "name": "Colored Smoke",
+      "mode": "smoke",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_034",
+      "name": "Cinematic Fog",
+      "mode": "fog",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_035",
+      "name": "Ground Fog",
+      "mode": "groundfog",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_036",
+      "name": "Mist",
+      "mode": "fog",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_037",
+      "name": "Haze",
+      "mode": "haze",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_038",
+      "name": "Smoke Explosion",
+      "mode": "smokeburst",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_039",
+      "name": "Smoke Vortex",
+      "mode": "smokevortex",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_040",
+      "name": "Dry Ice",
+      "mode": "groundfog",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_041",
+      "name": "Lightning",
+      "mode": "bolt",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_042",
+      "name": "Thunder Flash",
+      "mode": "flash",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_043",
+      "name": "Electric Sparks",
+      "mode": "spark",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_044",
+      "name": "Electric Aura",
+      "mode": "arc",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_045",
+      "name": "Electric Shock",
+      "mode": "arc",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_046",
+      "name": "Blue Lightning",
+      "mode": "bolt",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_047",
+      "name": "Red Lightning",
+      "mode": "bolt",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_048",
+      "name": "Plasma Energy",
+      "mode": "plasma",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_049",
+      "name": "Electric Border",
+      "mode": "border",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_050",
+      "name": "Lightning Storm",
+      "mode": "stormbolt",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_051",
+      "name": "Falling Leaves",
+      "mode": "leaf",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_052",
+      "name": "Autumn Leaves",
+      "mode": "leaf",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_053",
+      "name": "Sakura Petals",
+      "mode": "petal",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_054",
+      "name": "Rose Petals",
+      "mode": "petal",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_055",
+      "name": "Flower Rain",
+      "mode": "flower",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_056",
+      "name": "Flying Butterflies",
+      "mode": "butterfly",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_057",
+      "name": "Fireflies",
+      "mode": "firefly",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_058",
+      "name": "Pollen Particles",
+      "mode": "dust",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_059",
+      "name": "Sandstorm",
+      "mode": "sand",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_060",
+      "name": "Floating Feathers",
+      "mode": "feather",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_061",
+      "name": "Water Splash",
+      "mode": "splash",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_062",
+      "name": "Water Ripple",
+      "mode": "ripple",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_063",
+      "name": "Underwater",
+      "mode": "underwater",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_064",
+      "name": "Water Bubbles",
+      "mode": "bubble",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_065",
+      "name": "Water Droplets",
+      "mode": "drops",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_066",
+      "name": "Ocean Waves",
+      "mode": "wave",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_067",
+      "name": "Water Caustics",
+      "mode": "caustic",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_068",
+      "name": "Water Distortion",
+      "mode": "distort",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_069",
+      "name": "Liquid Splash",
+      "mode": "splash",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_070",
+      "name": "Liquid Metal",
+      "mode": "metal",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_071",
+      "name": "Lens Flare",
+      "mode": "flare",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_072",
+      "name": "Light Leak",
+      "mode": "leak",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_073",
+      "name": "God Rays",
+      "mode": "rays",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_074",
+      "name": "Bokeh Lights",
+      "mode": "bokeh",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_075",
+      "name": "Bloom",
+      "mode": "bloom",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_076",
+      "name": "Golden Glow",
+      "mode": "glow",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_077",
+      "name": "Prism Refraction",
+      "mode": "prism",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_078",
+      "name": "Light Sweep",
+      "mode": "sweep",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_079",
+      "name": "Anamorphic Flare",
+      "mode": "anamorphic",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_080",
+      "name": "Light Trails",
+      "mode": "trail",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_081",
+      "name": "Starfield",
+      "mode": "star",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_082",
+      "name": "Shooting Stars",
+      "mode": "shoot",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_083",
+      "name": "Meteor Shower",
+      "mode": "shoot",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_084",
+      "name": "Galaxy",
+      "mode": "galaxy",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_085",
+      "name": "Nebula",
+      "mode": "nebula",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_086",
+      "name": "Cosmic Dust",
+      "mode": "dust",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_087",
+      "name": "Black Hole",
+      "mode": "blackhole",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_088",
+      "name": "Warp Speed",
+      "mode": "warp",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_089",
+      "name": "Aurora",
+      "mode": "aurora",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_090",
+      "name": "Solar Flare",
+      "mode": "solar",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_091",
+      "name": "Confetti",
+      "mode": "confetti",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_092",
+      "name": "Golden Confetti",
+      "mode": "confetti",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_093",
+      "name": "Confetti Explosion",
+      "mode": "confettiburst",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_094",
+      "name": "Fireworks",
+      "mode": "fireworks",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_095",
+      "name": "Golden Fireworks",
+      "mode": "fireworks",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_096",
+      "name": "Floating Hearts",
+      "mode": "heart",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_097",
+      "name": "Heart Explosion",
+      "mode": "heartburst",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_098",
+      "name": "Floating Balloons",
+      "mode": "balloon",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_099",
+      "name": "Streamers",
+      "mode": "streamer",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_100",
+      "name": "Celebration Sparkles",
+      "mode": "spark",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_101",
+      "name": "Energy Aura",
+      "mode": "arc",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_102",
+      "name": "Magic Circle",
+      "mode": "magic",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_103",
+      "name": "Energy Wave",
+      "mode": "ripple",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_104",
+      "name": "Energy Orb",
+      "mode": "orb",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_105",
+      "name": "Neon Energy",
+      "mode": "plasma",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_106",
+      "name": "Spirit Aura",
+      "mode": "smokevortex",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_107",
+      "name": "Magic Portal",
+      "mode": "portal",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_108",
+      "name": "Shockwave",
+      "mode": "shock",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_109",
+      "name": "Energy Explosion",
+      "mode": "burst",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_110",
+      "name": "Superpower Aura",
+      "mode": "power",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_111",
+      "name": "Glass Shatter",
+      "mode": "glass",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_112",
+      "name": "Pixel Disintegration",
+      "mode": "pixel",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_113",
+      "name": "Dust Disintegration",
+      "mode": "disintegrate",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_114",
+      "name": "Particle Dissolve",
+      "mode": "dissolve",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_115",
+      "name": "Explosion",
+      "mode": "explosion",
+      "backend": "v4-atmosphere",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_116",
+      "name": "Debris",
+      "mode": "debris",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_117",
+      "name": "Film Burn",
+      "mode": "burn",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_118",
+      "name": "Heat Distortion",
+      "mode": "heat",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_119",
+      "name": "Digital Rain",
+      "mode": "digital",
+      "backend": "v3-inherited",
+      "calibration": "reference_required"
+    },
+    {
+      "id": "vfx_120",
+      "name": "Holographic Particles",
+      "mode": "holo",
+      "backend": "v4-physics",
+      "calibration": "reference_required"
+    }
+  ]
+}
