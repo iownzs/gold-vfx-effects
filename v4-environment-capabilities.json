@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "counts": {
     "v4-physics": 53,
-    "v3-inherited": 48,
+    "v4-optics": 48,
     "v4-atmosphere": 19
   },
   "entries": [
@@ -73,7 +73,7 @@
       "id": "vfx_010",
       "name": "Particle Vortex",
       "mode": "vortex",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -101,7 +101,7 @@
       "id": "vfx_014",
       "name": "Rain on Glass",
       "mode": "drops",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -199,7 +199,7 @@
       "id": "vfx_028",
       "name": "Fire Ring",
       "mode": "ring",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -213,7 +213,7 @@
       "id": "vfx_030",
       "name": "Fire Trail",
       "mode": "trail",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -290,14 +290,14 @@
       "id": "vfx_041",
       "name": "Lightning",
       "mode": "bolt",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_042",
       "name": "Thunder Flash",
       "mode": "flash",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -311,49 +311,49 @@
       "id": "vfx_044",
       "name": "Electric Aura",
       "mode": "arc",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_045",
       "name": "Electric Shock",
       "mode": "arc",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_046",
       "name": "Blue Lightning",
       "mode": "bolt",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_047",
       "name": "Red Lightning",
       "mode": "bolt",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_048",
       "name": "Plasma Energy",
       "mode": "plasma",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_049",
       "name": "Electric Border",
       "mode": "border",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_050",
       "name": "Lightning Storm",
       "mode": "stormbolt",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -437,14 +437,14 @@
       "id": "vfx_062",
       "name": "Water Ripple",
       "mode": "ripple",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_063",
       "name": "Underwater",
       "mode": "underwater",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -458,28 +458,28 @@
       "id": "vfx_065",
       "name": "Water Droplets",
       "mode": "drops",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_066",
       "name": "Ocean Waves",
       "mode": "wave",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_067",
       "name": "Water Caustics",
       "mode": "caustic",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_068",
       "name": "Water Distortion",
       "mode": "distort",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -493,77 +493,77 @@
       "id": "vfx_070",
       "name": "Liquid Metal",
       "mode": "metal",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_071",
       "name": "Lens Flare",
       "mode": "flare",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_072",
       "name": "Light Leak",
       "mode": "leak",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_073",
       "name": "God Rays",
       "mode": "rays",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_074",
       "name": "Bokeh Lights",
       "mode": "bokeh",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_075",
       "name": "Bloom",
       "mode": "bloom",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_076",
       "name": "Golden Glow",
       "mode": "glow",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_077",
       "name": "Prism Refraction",
       "mode": "prism",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_078",
       "name": "Light Sweep",
       "mode": "sweep",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_079",
       "name": "Anamorphic Flare",
       "mode": "anamorphic",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_080",
       "name": "Light Trails",
       "mode": "trail",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -591,7 +591,7 @@
       "id": "vfx_084",
       "name": "Galaxy",
       "mode": "galaxy",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -612,28 +612,28 @@
       "id": "vfx_087",
       "name": "Black Hole",
       "mode": "blackhole",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_088",
       "name": "Warp Speed",
       "mode": "warp",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_089",
       "name": "Aurora",
       "mode": "aurora",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_090",
       "name": "Solar Flare",
       "mode": "solar",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -710,35 +710,35 @@
       "id": "vfx_101",
       "name": "Energy Aura",
       "mode": "arc",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_102",
       "name": "Magic Circle",
       "mode": "magic",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_103",
       "name": "Energy Wave",
       "mode": "ripple",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_104",
       "name": "Energy Orb",
       "mode": "orb",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_105",
       "name": "Neon Energy",
       "mode": "plasma",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -752,14 +752,14 @@
       "id": "vfx_107",
       "name": "Magic Portal",
       "mode": "portal",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_108",
       "name": "Shockwave",
       "mode": "shock",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -787,21 +787,21 @@
       "id": "vfx_112",
       "name": "Pixel Disintegration",
       "mode": "pixel",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_113",
       "name": "Dust Disintegration",
       "mode": "disintegrate",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_114",
       "name": "Particle Dissolve",
       "mode": "dissolve",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
@@ -822,21 +822,21 @@
       "id": "vfx_117",
       "name": "Film Burn",
       "mode": "burn",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_118",
       "name": "Heat Distortion",
       "mode": "heat",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
       "id": "vfx_119",
       "name": "Digital Rain",
       "mode": "digital",
-      "backend": "v3-inherited",
+      "backend": "v4-optics",
       "calibration": "reference_required"
     },
     {
