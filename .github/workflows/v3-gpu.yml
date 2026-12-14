@@ -28,3 +28,5 @@ jobs:
       - run: node tests/v4-environment.cjs
 
       - run: node tests/v4-optics-3d.cjs
+
+      - run: node tests/v4-preview.cjs
