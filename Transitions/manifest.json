@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "status": "ready",
+  "effects": [
+    {
+      "id": "vfx_531",
+      "name": "Helmet Dive",
+      "category": "18_Transitions",
+      "kind": "transition",
+      "mode": "zoom",
+      "variant": 10,
+      "settings": {
+        "intensity": 95,
+        "speed": 40,
+        "density": 50,
+        "size": 100,
+        "opacity": 65,
+        "glow": 45,
+        "color": "#FFD60A"
+      },
+      "path": "Transitions/Moto/Helmet_Dive.json",
+      "type": "preset",
+      "bytes": 291,
+      "sha256": "521cddd1b886bf8e4fb2bdda3e03f06fd793f18d01bb54edbf7eb3cab526e927"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "vfx_531",
+  "name": "Helmet Dive",
+  "category": "18_Transitions",
+  "kind": "transition",
+  "mode": "zoom",
+  "variant": 10,
+  "settings": {
+    "intensity": 95,
+    "speed": 40,
+    "density": 50,
+    "size": 100,
+    "opacity": 65,
+    "glow": 45,
+    "color": "#FFD60A"
+  }
+}
